@@ -12,7 +12,7 @@ My research studies how information is acquired, processed, and incorporated int
 
 <h3 style="margin: 35px 0px 10px;">Job Market Paper</h3>
 
-<p><strong>Market Access and the Production of Information</strong> <em>(Job Market Paper; under review at the Journal of Finance; <a href="https://doi.org/10.2139/ssrn.7759920" style="color:#000; font-style:normal; text-decoration:none; font-family:'Menlo', 'Consolas', monospace; font-size:0.78em; letter-spacing:-0.03em;">DOI: 10.2139/ssrn.7759920</a>)</em> <a href="/assets/documents/Ran_LIU_JMP_market_access_full.pdf">[PDF]</a><br>
+<p><strong>Market Access and the Production of Information</strong> <em>(Job Market Paper; under review at the Journal of Finance; <a href="https://doi.org/10.2139/ssrn.7759920" style="color:#000; font-style:normal; text-decoration:none; font-family:'Menlo', 'Consolas', monospace; font-size:0.78em; letter-spacing:-0.03em;">DOI: 10.2139/ssrn.7759920</a>)</em> <a href="/assets/documents/Ran_LIU_JMP_market_access.pdf">[PDF]</a><br>
 
 <em>Funding:</em> Chazen Institute for Global Business, Bernstein Center for Leadership and Ethics.<br>
 <em>Presentations:</em> Columbia (2020, 2021, 2022); China International Forum on Finance and Policy (2026, scheduled).<br>
